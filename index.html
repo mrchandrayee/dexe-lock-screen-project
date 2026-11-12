@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#321b22">
+  <title>Lock Screen — DEXE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="heading">Lock Screen</div>
+    <section class="phone" aria-label="Interactive lock screen preview">
+      <div class="side-button left"></div><div class="side-button right"></div>
+      <div class="screen" id="screen">
+        <div class="wallpaper"></div>
+        <div class="statusbar">
+          <span class="signal"><i></i><i></i><i></i></span>
+          <span class="island"></span>
+          <span class="status-icons"><span>◖</span><span>▮</span><span class="battery"><b></b></span></span>
+        </div>
+        <div class="date" id="date">Wednesday, October 8</div>
+        <div class="clock" id="clock">8:28</div>
+        <section class="widgets">
+          <article class="widget battery-widget">
+            <div class="widget-icon"><span class="battery-large"><b></b></span></div>
+            <div class="widget-copy">
+              <strong id="battery-value">25%</strong>
+              <span>Phone</span>
+              <div class="progress"><i></i></div>
+            </div>
+          </article>
+          <article class="widget weather-widget">
+            <div class="weather-top"><span class="moon">◔</span><strong>11°</strong><small>Next hour ›</small></div>
+            <span class="weather-desc">Mostly Clear</span>
+            <span class="weather-percent">0%</span>
+          </article>
+        </section>
+        <div class="notifications" id="notifications">
+          <article class="notification">
+            <div class="app-icon instagram">◎</div>
+            <div class="notification-content">
+              <div class="notification-top"><strong>Instagram</strong><time>now</time></div>
+              <p>DEXE liked your photo</p>
+            </div>
+          </article>
+          <article class="notification">
+            <div class="app-icon messages"><span>●</span></div>
+            <div class="notification-content">
+              <div class="notification-top"><strong>Messages</strong><time>2m ago</time></div>
+              <p>Hey DEXE, are we still on for tonight?</p>
+            </div>
+          </article>
+        </div>
+        <div class="lock-actions">
+          <button id="flashlight" class="round-action" aria-label="Toggle flashlight" title="Flashlight">♜</button>
+          <button id="camera" class="round-action" aria-label="Open camera preview" title="Camera">▣</button>
+        </div>
+        <div class="home-indicator"></div>
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+    <div class="tech">HTML5&nbsp; | &nbsp;CSS3&nbsp; | &nbsp;JS</div>
+    <footer>@DexeOfficial</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
